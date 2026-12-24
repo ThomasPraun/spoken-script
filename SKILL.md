@@ -106,8 +106,9 @@ It counts only the spoken words (marks, headings and notes excluded), times each
 Then go through this list and fix any failure:
 
 - [ ] Hook: lands on the first word, passes the hook checklist, and the script keeps its promise.
-- [ ] Structure: no weak hook, no flat middle, no buried payoff (`references/structures.md`); every open loop closed; one CTA.
-- [ ] Human: no survivors of the common tells ("not X but Y", manufactured punchlines, generic closers, greetings or self-introductions anywhere ("Hi, I'm...", "today we're...", "by the end of this video"), "like and subscribe", "see you next time").
+- [ ] Structure: no weak hook, no flat middle, no buried payoff (`references/structures.md`); every open loop closed; one main CTA (on YouTube, plus the engagement ask below).
+- [ ] Human: no survivors of the common tells ("not X but Y", manufactured punchlines, generic closers, greetings or self-introductions anywhere ("Hi, I'm...", "today we're...", "by the end of this video"), "like and subscribe" as a stock closer or outside YouTube, "see you next time").
+- [ ] YouTube only: exactly one like and subscribe ask, right after the most valuable moment, tied to what was just shown (`references/structures.md`, "YouTube engagement ask"). None on other platforms unless the user asks.
 - [ ] Lists: find every enumeration of three (items, adjectives, benefits, "why X, why Y, and Z"). Keep it only if the content really has three parts and the third is the strongest; otherwise use two, or four, or one.
 - [ ] Eloquence: passes the swap, picture, stake and change tests; at least one image or scene of its own; figures scarce and earned.
 - [ ] Voice: sounds like the profile, or the notes say it isn't calibrated.

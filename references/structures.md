@@ -57,11 +57,22 @@ Checks: no stretch over ~60 s without a change; every open loop closed; the intr
 
 ## CTA
 
-- One ask. Several asks cancel each other ("start today, save it and send it" is three).
+- One main ask. Several asks cancel each other ("start today, save it and send it" is three).
 - Understood on first hearing. Say it to someone with no context: if they'd ask "who?" or "what?", rewrite it.
-- Tie it to the content. Ask for something specific: "send this to whoever always picks the restaurant", "save it for your next move", "tell me yours in the comments". Avoid "like and subscribe" stacks and "tag 3 friends".
+- Tie it to the content. Ask for something specific: "send this to whoever always picks the restaurant", "save it for your next move", "tell me yours in the comments". Avoid "tag 3 friends" and "like and subscribe" as a reflex closer; on YouTube, follow the next section.
 - In short-form, a light implicit prompt around 70% plus the explicit close works; a closing line that loops to the hook can be the CTA itself.
 - For a Short pointing to a long video: give most of the answer, then send them to the full version.
+
+## YouTube engagement ask
+
+Only for YouTube videos. Many viewers like the video when someone reminds them and forget when nobody does, so ask, but once:
+
+- **Once per video.** Like and subscribe go together, in one or two short sentences. Never repeat them in the intro or the close.
+- **Right after the most valuable moment**: a result the viewer has just seen, a problem just solved. Never before giving anything, and never cutting a step in half.
+- **Tied to what just happened**, with a real reason to subscribe: "Si te sirvió ver esto, dejame un like. Y suscribite, que en cada video hago...". Say what the channel gives, not "it helps me a lot".
+- **Comments**: one specific question about the topic, usually in the close. "¿Qué grabación tenés sin editar?", not "tell me what you think".
+- The main CTA stays the main one, in the close. The engagement ask never competes with it in the same sentence.
+- Mark it with a visual (the like and subscribe buttons on screen) and get back to the content at once.
 
 ## Word budget
 
